@@ -1,0 +1,4 @@
+RAG significa Retrieval-Augmented Generation, uma técnica que combina busca em documentos com geração de respostas por modelos de linguagem.
+A técnica RAG permite que um modelo consulte uma base de conhecimento antes de responder uma pergunta.
+Embeddings são vetores numéricos que representam o significado de textos.
+O VS Code é um editor de código-fonte criado pela Microsoft.
